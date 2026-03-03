@@ -1,0 +1,98 @@
+
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Felszerelés lista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Felszerelés lista</h1>
+    <form>
+      <div class="grid">
+        <!-- BAL OSZLOP -->
+        <section class="card">
+          <h2>Személyes felszerelés:</h2>
+          <label class="item"><input type="checkbox" name="szemelyes" value="turahatizsak" /> túrahátizsák (min. 50L-es)</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="fejlampa" /> fejlámpa (+tartalék elem vagy powerbank ha tölthető)</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="tisztasagi" /> alapvető tisztasági felszerelés (csak a legszükségesebbek)</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="fenyvisszavero" /> fényvisszaverő mellény</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="biblia" /> Biblia</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="eletmento_folia" /> életmentő fólia vagy túlélő zsák</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="kislapat" /> kislapát (ürülék elásásához)</label>
+          <label class="item"><input type="checkbox" name="szemelyes" value="furesz" /> fűrész</label>
+
+          <h2>Alváshoz:</h2>
+          <label class="item"><input type="checkbox" name="alvas" value="halozsak" /> meleg (!) hálózsák (vízálló zsákba csomagolva!)</label>
+          <label class="item"><input type="checkbox" name="alvas" value="polifoam" /> polifoam/matrac</label>
+
+          <h2>Főzési/étkezési felszerelés:</h2>
+          <label class="item"><input type="checkbox" name="fozes" value="kes_villa_kanal" /> kés, villa, kanál</label>
+          <label class="item"><input type="checkbox" name="fozes" value="edeny_csajka" /> edény vagy csajka</label>
+          <label class="item"><input type="checkbox" name="fozes" value="bogre" /> bögre</label>
+        </section>
+
+        <!-- KOZEP OSZLOP -->
+        <section class="card">
+          <label class="item"><input type="checkbox" name="altalanos" value="2l_viz" /> 2 liter víz</label>
+          <label class="item"><input type="checkbox" name="altalanos" value="konyharuha" /> konyharuha</label>
+          <label class="item"><input type="checkbox" name="altalanos" value="fozoedeny" /> min 0,5L-es főzőedény</label>
+
+          <h2>Csoportos felszerelés:</h2>
+          <label class="item"><input type="checkbox" name="csoportos" value="sator" /> sátor 2-3 személyenként</label>
+          <label class="item"><input type="checkbox" name="csoportos" value="tajolo" /> tájoló (min. 1db/csapat)</label>
+          <label class="item"><input type="checkbox" name="csoportos" value="ongyujto" /> öngyújtó (min. 1db/csapat)</label>
+          <label class="item"><input type="checkbox" name="csoportos" value="kotel" /> 10 méter 8 mm átmérőjű kötél (min. 1db/csapat)</label>
+
+          <h2>Ruházat:</h2>
+          <label class="item"><input type="checkbox" name="ruhazat" value="vizhatlan_kabat" /> vízhatlan meleg kabát vagy esőkabát+meleg kabát</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="esonadrag" /> esőnadrág</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="turanadrag" /> túranadrág</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="hosszu_ujju" /> hosszú ujjú felső</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="thermo" /> thermo aláöltözet (akár több váltás)</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="polar" /> polár pulóver</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="sal" /> sál</label>
+          <label class="item"><input type="checkbox" name="ruhazat" value="kesztyu" /> kesztyű</label>
+        </section>
+
+        <!-- JOBB OSZLOP -->
+        <section class="card">
+          <label class="item"><input type="checkbox" name="egyeb" value="sapka" /> sapka</label>
+          <label class="item"><input type="checkbox" name="egyeb" value="vastag_zokni" /> vastag zokni</label>
+          <label class="item"><input type="checkbox" name="egyeb" value="sportcipo" /> régi elhasznált sportcipő</label>
+          <label class="item"><input type="checkbox" name="egyeb" value="rovidnadrag_polo" /> rövidnadrág és póló (ami lehet koszos és vizes)</label>
+          <label class="item"><input type="checkbox" name="egyeb" value="bakancs" /> megbízható, kipróbált bakancs (!)</label>
+
+          <h2>Extrák igény szerint:</h2>
+          <label class="item"><input type="checkbox" name="extra" value="napszemuveg" /> napszemüveg</label>
+          <label class="item"><input type="checkbox" name="extra" value="vizhatlan_poncso" /> vízhatlan poncsó</label>
+          <label class="item"><input type="checkbox" name="extra" value="esohuzat" /> esőhuzat hátizsákhoz</label>
+          <label class="item"><input type="checkbox" name="extra" value="valtas_also_zokni" /> váltás alsónadrág és zokni</label>
+          <label class="item"><input type="checkbox" name="extra" value="turabot" /> túrabot</label>
+          <label class="item"><input type="checkbox" name="extra" value="zseb_turakes" /> zseb- vagy túrakés</label>
+          <label class="item"><input type="checkbox" name="extra" value="zsebkendo" /> zsebkendő</label>
+          <label class="item"><input type="checkbox" name="extra" value="parna" /> párna</label>
+          <label class="item"><input type="checkbox" name="extra" value="fuldugo" /> füldugó</label>
+          <label class="item"><input type="checkbox" name="extra" value="labszarvedo" /> lábszárvédő/kamásli</label>
+          <label class="item"><input type="checkbox" name="extra" value="kis_torolkozo" /> kis törölköző</label>
+        </section>
+      </div>
+    </form>
+
+    <hr class="section-divider">
+
+    <details>
+      <summary>Mentett állapot (localStorage)</summary>
+      <p>
+        <button id="copyBtn" type="button">📋 Másolás</button>
+        <span id="copyStatus" class="copy-status"></span>
+      </p>
+      <textarea id="storageOutput" class="storage-output"></textarea>
+    </details>
+  </main>
+  <script src="script.js"></script>
+
+</body>
+</html>
